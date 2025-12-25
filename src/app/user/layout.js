@@ -13,4 +13,4 @@ export default function UserRootLayout({ children }) {
       <UserFooter />
     </div>
   );
-}
+} 

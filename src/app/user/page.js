@@ -22,7 +22,7 @@ export default function DashboardPage() {
           Lihat Ranking Sekolah
         </Link>
       </div>
-
+ 
       {/* Top Ranking Section */}
       <div className="container mx-auto py-16 px-6">
         <h2 className="text-3xl font-bold text-gray-900 mb-12 text-center">
