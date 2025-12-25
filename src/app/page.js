@@ -15,7 +15,7 @@ export default function DashboardPage() {
       {/* Hero Section */}
       <div className="bg-gray-100 py-20 px-6 text-center">
         <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">
-          TEMUKAN SEKOLAH TERBAIK DI DAERAHMU!
+          TEMUKAN SEKOLAH TERBAIK DI DAERAHMUUUUUU!
         </h1>
         <p className="text-base text-gray-700 mb-8 max-w-2xl mx-auto">
           Platform rating sekolah terpercaya untuk membantu Anda menemukan sekolah terbaik.
